@@ -3,7 +3,7 @@
 namespace PowerCalcAndTest;
 
 [TestClass]
-public sealed class Test1
+public sealed class PowerCalculatorTests
 {
     private PowerCalculator calc;
     [TestInitialize]
