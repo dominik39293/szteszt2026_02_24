@@ -1,0 +1,14 @@
+C:\Users\tanulo\RiderProjects\PowerCalc_HokeDominik\PowerCalc\bin\Debug\net9.0\PowerCalc.exe
+C:\Users\tanulo\RiderProjects\PowerCalc_HokeDominik\PowerCalc\bin\Debug\net9.0\PowerCalc.deps.json
+C:\Users\tanulo\RiderProjects\PowerCalc_HokeDominik\PowerCalc\bin\Debug\net9.0\PowerCalc.runtimeconfig.json
+C:\Users\tanulo\RiderProjects\PowerCalc_HokeDominik\PowerCalc\bin\Debug\net9.0\PowerCalc.dll
+C:\Users\tanulo\RiderProjects\PowerCalc_HokeDominik\PowerCalc\bin\Debug\net9.0\PowerCalc.pdb
+C:\Users\tanulo\RiderProjects\PowerCalc_HokeDominik\PowerCalc\obj\Debug\net9.0\PowerCalc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tanulo\RiderProjects\PowerCalc_HokeDominik\PowerCalc\obj\Debug\net9.0\PowerCalc.AssemblyInfoInputs.cache
+C:\Users\tanulo\RiderProjects\PowerCalc_HokeDominik\PowerCalc\obj\Debug\net9.0\PowerCalc.AssemblyInfo.cs
+C:\Users\tanulo\RiderProjects\PowerCalc_HokeDominik\PowerCalc\obj\Debug\net9.0\PowerCalc.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\RiderProjects\PowerCalc_HokeDominik\PowerCalc\obj\Debug\net9.0\PowerCalc.dll
+C:\Users\tanulo\RiderProjects\PowerCalc_HokeDominik\PowerCalc\obj\Debug\net9.0\refint\PowerCalc.dll
+C:\Users\tanulo\RiderProjects\PowerCalc_HokeDominik\PowerCalc\obj\Debug\net9.0\PowerCalc.pdb
+C:\Users\tanulo\RiderProjects\PowerCalc_HokeDominik\PowerCalc\obj\Debug\net9.0\PowerCalc.genruntimeconfig.cache
+C:\Users\tanulo\RiderProjects\PowerCalc_HokeDominik\PowerCalc\obj\Debug\net9.0\ref\PowerCalc.dll
